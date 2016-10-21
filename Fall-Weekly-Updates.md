@@ -1,10 +1,10 @@
 # Fall Weekly Updates 
 
 ### [Week 3](https://github.com/slichlyter12/Postal/wiki/Week-3)
-### [Week 4]()
-### [Week 5]()
-### [Week 6]()
-### [Week 7]()
-### [Week 8]()
-### [Week 9]()
-### [Week 10]()
+### [Week 4](https://github.com/slichlyter12/Postal/wiki/Week-4)
+### [Week 5](https://github.com/slichlyter12/Postal/wiki/Week-5)
+### [Week 6](https://github.com/slichlyter12/Postal/wiki/Week-6)
+### [Week 7](https://github.com/slichlyter12/Postal/wiki/Week-7)
+### [Week 8](https://github.com/slichlyter12/Postal/wiki/Week-8)
+### [Week 9](https://github.com/slichlyter12/Postal/wiki/Week-9)
+### [Week 10](https://github.com/slichlyter12/Postal/wiki/Week-10)
