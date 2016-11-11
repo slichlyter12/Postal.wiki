@@ -14,7 +14,7 @@ I made a log of some of our meetings do you want it?
 
 | Day| Time    | Message  |
 |----------------|-----|---|
-|   Wed 11-09          |16:34|start                                            |
+|   Wed 11-09 |16:34|start                                            |
 |               |16:34|This is the worst!   |
 |               |16:34|Trump got elected and JavaScript is terrible   |
 |               |16:34|I don't understand promises or Thenables.    |
