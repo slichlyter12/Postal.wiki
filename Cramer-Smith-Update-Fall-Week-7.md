@@ -12,9 +12,9 @@ We are still trying to figure out who is going to be a in charge of which part e
 
 I made a log of some of our meetings do you want it? 
 
-| Wed 2016-11-09 |     |   |
+| Day| Time    | Message  |
 |----------------|-----|---|
-|             |16:34|start                                            |
+|   Wed 2016-11-09          |16:34|start                                            |
 |               |16:34|This is the worst!   |
 |               |16:34|Trump got elected and JavaScript is terrible   |
 |               |16:34|I don't understand promises or Thenables.    |
@@ -26,6 +26,7 @@ I made a log of some of our meetings do you want it?
 |                |13:16|and it makes a preview window! |
 |                |16:12|We met with Scaffidi it was great|
 |                |16:12|We now have a basic architecture that we are going to follow|
+
 
 # What We Are Going To Do
 
