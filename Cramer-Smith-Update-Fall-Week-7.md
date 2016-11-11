@@ -13,15 +13,14 @@ We are still trying to figure out who is going to be a in charge of which part e
 I made a log of some of our meetings do you want it? 
 
 | Wed 2016-11-09 |     |   |
-|----------------|-----|----------------------------------------------------------------------------------------|
-|                |16:34|start                                            |
-|                |16:34|This is the worst!   |
-|                |16:34|Trump got elected and JavaScript is terrible   |
-|                |16:34|I don't understand promises or Thenables.    |
-|                |16:34|We got a list of files printed to a HTML file.   |
-|                |12:12|we have decided to use TypeScript cause the all the examples are in TypeScript          |
-|                |12:13|Eric and Zach installed node on to their computers and each went through the process of |
-|                |     |making an extension.|
+|----------------|-----|---|
+|             |16:34|start                                            |
+|               |16:34|This is the worst!   |
+|               |16:34|Trump got elected and JavaScript is terrible   |
+|               |16:34|I don't understand promises or Thenables.    |
+|           |16:34|We got a list of files printed to a HTML file.   |
+|             |12:12|we have decided to use TypeScript cause the all the examples are in TypeScript          |
+|                |12:13|Eric and Zach installed node on to their computers and each went through the process of making an extension.|
 |                |12:14|This time it will be a TypeScript extension. |
 |                |13:15|We now how have an extension.ts|
 |                |13:16|and it makes a preview window! |
