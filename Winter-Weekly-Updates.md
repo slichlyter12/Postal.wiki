@@ -1,5 +1,5 @@
 # Winter Updates 
-* [Week 1]( ) 
+* [Week 1](https://github.com/slichlyter12/Postal/wiki/Winter-Week-1) 
 * [Week 2]( ) 
 * [Week 3]( ) 
 * [Week 4]( ) 
@@ -9,4 +9,3 @@
 * [Week 8]( ) 
 * [Week 9]( ) 
 * [Week 10]( ) 
-
