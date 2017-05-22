@@ -6,6 +6,3 @@
 * [Week 5](https://github.com/slichlyter12/Postal/wiki/Spring-Week-5) 
 * [Week 6](https://github.com/slichlyter12/Postal/wiki/Spring-Week-6) 
 * [Week 7](https://github.com/slichlyter12/Postal/wiki/Spring-Week-7) 
-* [Week 8](https://github.com/slichlyter12/Postal/wiki/Spring-Week-8) 
-* [Week 9](https://github.com/slichlyter12/Postal/wiki/Spring-Week-9) 
-* [Week 10](https://github.com/slichlyter12/Postal/wiki/Spring-Week-10) 
